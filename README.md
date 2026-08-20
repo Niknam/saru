@@ -1,6 +1,6 @@
 # Saru
 
-Spela in, transkribera och analysera samtal. Allt sker på din dator. Inget ljud och ingen text skickas vidare.
+Tal till text med talaridentifiering. Allt körs lokalt och offline. Inget lämnar din dator.
 
 ## Installera
 
